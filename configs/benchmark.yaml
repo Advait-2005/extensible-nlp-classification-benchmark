@@ -1,0 +1,44 @@
+project:
+  name: "extensible-nlp-classification-benchmark"
+  random_state: 42
+
+data:
+  local_candidates:
+    - "data/data_news.json"
+    - "data/News_Category_Dataset_v3.json"
+    - "~/Downloads/data_news.json"
+    - "~/Downloads/News_Category_Dataset_v3.json"
+  hf_dataset_id: "heegyu/news-category-dataset"
+  cache_path: "data/news_category_cached.jsonl"
+  categories:
+    - "ENTERTAINMENT"
+    - "POLITICS"
+    - "TECH"
+  use_short_description: false
+  val_size: 0.10
+  test_size: 0.20
+
+features:
+  spacy_model: "en_core_web_sm"
+  ner_labels:
+    - "PERSON"
+    - "ORG"
+    - "GPE"
+    - "PRODUCT"
+    - "EVENT"
+    - "NORP"
+  tfidf_max_features: 25000
+  tfidf_ngram_range: [1, 2]
+
+models:
+  word2vec:
+    vector_size: 128
+    window: 5
+    min_count: 2
+    epochs: 12
+  distilbert:
+    pretrained_name: "distilbert-base-uncased"
+    max_length: 64
+    batch_size: 64
+    epochs: 2
+    learning_rate: 3.0e-5

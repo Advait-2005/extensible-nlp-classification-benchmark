@@ -1,0 +1,202 @@
+[
+  {
+    "headline": "The Congress Challenges But Thrills",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9978,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "Bill Burr Tears Into Florida Gov. Ron DeSantis, \u2018F**king Piece Of S**t Politicians\u2019",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9976,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "WaPo: GOP In Panic Mode Over Carson, Trump",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9973,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "A Tale Fit For A John le Carr\u00e9 Novel (Only It Actually Happened)",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.997,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Trevor Noah Takes On 'The Ferguson Effect'",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9969,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Question to Trump: \"Have You No Sense of Decency, Sir?\"",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9966,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "Trump Woos Kids With Helicopter Rides At Iowa State Fair",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9966,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "Needed: An Educational Institute To Extend Dick Gregory\u2019s Legacies",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9964,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "Obama Still Has Time To Curb A Toxic Waste Crisis Caused By Gadgets",
+    "true_label": "TECH",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9964,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "These Are The Three Richard Spencer Fans Arrested For Attempted Homicide In Gainesville",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9963,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Voting For Kanye West Is 'Not Funny,' Warns Jennifer Aniston",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9962,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Tim Berners-Lee Honored At London 2012 Olympics Opening Ceremony (VIDEO)",
+    "true_label": "TECH",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9961,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Matt Damon Recruits NASA To Simulate Life On Mars",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9961,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "White House Wants To Close Homework Gap",
+    "true_label": "TECH",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.996,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "Justin Trudeau, Other World Leaders Praise Net Neutrality Ahead Of FCC's Planned Repeal",
+    "true_label": "TECH",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9958,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "Seth Meyers Has Low Expectations For The Next President's Comedic Talents",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9956,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Yes, Virginia, 'Die Hard' Is A Christmas Movie",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9954,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Louise Linton Apologizes For 'Indefensible' Instagram Post",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9954,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Killer Mike Speaks Out On Ferguson: 'Justice Is Not Always Served'",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9953,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "This Is Life On The Streets Of Hollywood When You're Young, Queer And Homeless",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9949,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Third-Party Run Wouldn't Be Easy For Donald Trump To Put Together",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9948,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "Barack Obama in SEAL Team Six: The Raid on Osama Bin Laden",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9948,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  },
+  {
+    "headline": "Gwen Ifill's Funeral Was A Revival Meeting For America",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9945,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "After Coming Forward About Her Rape, Jackie Fox 'Woke Up In A Parallel Universe'",
+    "true_label": "POLITICS",
+    "distilbert_pred": "ENTERTAINMENT",
+    "distilbert_confidence": 0.9944,
+    "tfidf_hybrid_pred": "ENTERTAINMENT",
+    "w2v_mlp_pred": "ENTERTAINMENT"
+  },
+  {
+    "headline": "Trump Disinvited From Conservative Forum Over Megyn Kelly Comments",
+    "true_label": "ENTERTAINMENT",
+    "distilbert_pred": "POLITICS",
+    "distilbert_confidence": 0.9943,
+    "tfidf_hybrid_pred": "POLITICS",
+    "w2v_mlp_pred": "POLITICS"
+  }
+]
